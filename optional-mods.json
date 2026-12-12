@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "optional": [
+    {
+      "id": "controllable",
+      "name": "controllable",
+      "file": "controllable-forge-1.20.1-0.21.8.jar",
+      "sha256": "55b79ed4efb5ffe12ea932850550cccc249b545438fffc59248054121017f941"
+    },
+    {
+      "id": "coordinatesdisplay",
+      "name": "coordinatesdisplay",
+      "file": "CoordinatesDisplay-forge-9.2.1.jar",
+      "sha256": "7d63f4ca66f209ed141670902cca5b876672b9b66395fc42217c52fc3abe1a8a"
+    },
+    {
+      "id": "imblocker",
+      "name": "imblocker",
+      "file": "IMBlocker-5.4.6.1-forge+1.17-1.20.4.jar",
+      "sha256": "6eef9760eb25e02160188f6b59c884cb0ba24c562a29356e96a03f06f9ec018c"
+    },
+    {
+      "id": "sound_physics_remastered",
+      "name": "sound_physics_remastered",
+      "file": "sound-physics-remastered-forge-1.20.1-1.5.1-gq-vcfix.jar",
+      "sha256": "7b46a92aac71f4c8b3a1c6cdb23dfbe79618b6500653e98d9b2d6142bd94c978"
+    }
+  ]
+}
